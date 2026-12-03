@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />    <application
+        android:allowBackup="true"
+        android:icon="@drawable/hotel"
+        android:label="@string/app_name"
+        android:name=".BoutiqueHotelBookingApplication"
+        android:theme="@style/Theme.BoutiqueHotelBooking">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+
+        <!-- Экран заставки -->
+        <activity
+            android:name=".ui.auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.BoutiqueHotelBooking">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Экран входа -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BoutiqueHotelBooking"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <!-- Экран регистрации -->
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BoutiqueHotelBooking"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <!-- Главный экран -->
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.BoutiqueHotelBooking" />
+
+
+        <!-- Остальные экраны -->
+        <activity android:name=".ui.products.ProductListActivity" android:theme="@style/Theme.BoutiqueHotelBooking" />
+        <activity android:name=".ui.products.ProductDetailActivity" android:theme="@style/Theme.BoutiqueHotelBooking" />
+        <activity android:name=".ui.profile.ProfileActivity" android:theme="@style/Theme.BoutiqueHotelBooking" />
+        <activity
+            android:name=".ui.orders.OrdersActivity"
+            android:exported="false" />
+        <!-- Экран статистики для админа === -->
+        <activity
+            android:name=".ui.admin.AdminStatsActivity"
+            android:theme="@style/Theme.BoutiqueHotelBooking"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.AdminOrdersActivity"
+            android:theme="@style/Theme.BoutiqueHotelBooking"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.AdminUsersActivity"
+            android:theme="@style/Theme.BoutiqueHotelBooking"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.AdminProductActivity"
+            android:theme="@style/Theme.BoutiqueHotelBooking"
+            android:exported="false" />
+        <activity
+            android:name=".ui.products.FavoritesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.AdminRoomTypesActivity"
+            android:exported="false" />
+    </application>
+</manifest>

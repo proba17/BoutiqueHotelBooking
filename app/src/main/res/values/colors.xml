@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основной современный цвет (Индиго) -->
+    <color name="primary">#6366F1</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="primary_light">#E0E7FF</color>
+
+    <!-- Акцентный цвет (для кнопок действия) -->
+    <color name="accent">#10B981</color> <!-- Изумрудный -->
+
+    <!-- Фоны и текст -->
+    <color name="background">#F8FAFC</color> <!-- Очень светлый серо-голубой -->
+    <color name="surface">#FFFFFF</color> <!-- Чистый белый для карточек -->
+    <color name="text_primary">#0F172A</color> <!-- Почти черный, мягче чем #000 -->
+    <color name="text_secondary">#64748B</color> <!-- Серый для второстепенного текста -->
+    <color name="chip_background">#2D2D2D</color>
+    <color name="chip_text">#E2E8F0</color>
+    <!-- Статусы -->
+    <color name="success">#10B981</color>
+    <color name="error">#EF4444</color>
+
+    <color name="border_light">#E5E7EF</color>
+    <color name="search_background">#F6F7FB</color>
+    <color name="bottom_nav_indicator">#DCE8FF</color>
+    <color name="quantity_button_background">#EEF2FF</color>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Основное приложение -->
+    <string name="app_name">Бутик-отели</string>
+
+    <!-- Фотография и информация об отеле -->
+    <string name="hotel_photo_description">Фотография гостиницы</string>
+    <string name="hotel_image_badge">✦ МЕСТО ДЛЯ ОТДЫХА</string>
+    <string name="hotel_detail_eyebrow">ВАШЕ МЕСТО СИЛЫ</string>
+    <string name="hotel_name_placeholder">Название отеля</string>
+
+    <!-- Доступность номеров -->
+    <string name="room_availability_title">Доступность номеров</string>
+    <string name="room_availability_choose_dates">Выберите даты проживания</string>
+    <string name="room_availability_checking">Проверяем доступность...</string>
+    <string name="availability_checkmark">✓</string>
+
+    <!-- Стоимость проживания -->
+    <string name="stay_cost_title">Стоимость проживания</string>
+    <string name="selected_room_price">Цена выбранного номера</string>
+    <string name="price_per_night_placeholder">— BYN / ночь</string>
+
+    <!-- Выбор номера -->
+    <string name="choose_room_title">Выберите номер</string>
+    <string name="choose_room_subtitle">Подберите подходящий вариант проживания</string>
+
+    <!-- Даты поездки -->
+    <string name="your_trip_title">Ваше путешествие</string>
+    <string name="your_trip_subtitle">Когда планируете приехать?</string>
+    <string name="check_in_label">ДАТА ЗАЕЗДА</string>
+    <string name="choose_check_in_date">Выбрать дату заезда</string>
+    <string name="check_out_label">ДАТА ВЫЕЗДА</string>
+    <string name="choose_check_out_date">Выбрать дату выезда</string>
+
+    <!-- Количество гостей -->
+    <string name="guest_count_title">Количество гостей</string>
+    <string name="adult_guests_label">Взрослые гости</string>
+    <string name="decrease_guest_count">Уменьшить количество гостей</string>
+    <string name="increase_guest_count">Увеличить количество гостей</string>
+    <string name="default_guest_count">2</string>
+    <string name="guest_minus">−</string>
+    <string name="guest_plus">+</string>
+
+    <!-- Итоговая стоимость -->
+    <string name="trip_cost_title">Стоимость путешествия</string>
+    <string name="stay_duration_label">Продолжительность</string>
+    <string name="one_night">1 ночь</string>
+    <string name="total_to_pay_label">Итого к оплате</string>
+    <string name="preliminary_cost_label">Предварительная стоимость</string>
+    <string name="zero_price">0.00 BYN</string>
+
+    <!-- Бронирование -->
+    <string name="book_room_button">Забронировать номер</string>
+    <string name="booking_price_note">Стоимость рассчитывается по выбранному типу номера и количеству ночей.</string>
+    <!-- Элементы списка отелей -->
+    <string name="search">Поиск отелей</string>
+    <string name="add_product">Добавить бутик-отель</string>
+    <string-array name="order_statuses">
+        <item>Новая бронь</item>
+        <item>Подтверждена</item>
+        <item>Завершена</item>
+        <item>Отменена</item>
+    </string-array>
+</resources>

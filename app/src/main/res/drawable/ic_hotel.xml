@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="150dp"
+    android:viewportWidth="150"
+    android:viewportHeight="150">
+
+    <!-- Основное здание отеля -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,130 L35,35 Q35,30 40,30 L110,30 Q115,30 115,35 L115,130 Z" />
+
+    <!-- Крыша -->
+    <path
+        android:fillColor="#F5C66A"
+        android:pathData="M28,35 L75,10 L122,35 Z" />
+
+    <!-- Окна слева -->
+    <path
+        android:fillColor="#244A78"
+        android:pathData="M46,43 L61,43 L61,58 L46,58 Z M46,68 L61,68 L61,83 L46,83 Z M46,93 L61,93 L61,108 L46,108 Z" />
+
+    <!-- Окна справа -->
+    <path
+        android:fillColor="#244A78"
+        android:pathData="M89,43 L104,43 L104,58 L89,58 Z M89,68 L104,68 L104,83 L89,83 Z M89,93 L104,93 L104,108 L89,108 Z" />
+
+    <!-- Центральный вход -->
+    <path
+        android:fillColor="#F5C66A"
+        android:pathData="M65,91 L85,91 L85,130 L65,130 Z" />
+
+    <!-- Основание здания -->
+    <path
+        android:fillColor="#F5C66A"
+        android:pathData="M25,130 L125,130 L125,137 L25,137 Z" />
+
+</vector>

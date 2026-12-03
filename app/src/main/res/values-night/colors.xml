@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Фоны -->
+    <color name="background">#121722</color>
+    <color name="surface">#1C2432</color>
+    <color name="search_background">#252F40</color>
+
+    <!-- Основные цвета -->
+    <color name="primary">#A5B4FC</color>
+    <color name="primary_dark">#818CF8</color>
+    <color name="primary_light">#373F70</color>
+    <color name="accent">#34D399</color>
+
+    <!-- Текст -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#A8B4C7</color>
+
+    <!-- Дополнительные элементы -->
+    <color name="chip_background">#303B4D</color>
+    <color name="chip_text">#E2E8F0</color>
+    <color name="border_light">#354154</color>
+
+    <!-- Нижняя навигация -->
+    <color name="bottom_nav_item_color">#A8B4C7</color>
+    <color name="bottom_nav_indicator">#373F70</color>
+    <color name="bottom_nav_ripple">#337F8CF8</color>
+
+    <!-- Статусы -->
+    <color name="success">#34D399</color>
+    <color name="error">#F87171</color>
+    <color name="quantity_button_background">#354154</color>
+</resources>
